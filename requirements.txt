@@ -1,0 +1,16 @@
+# Core libraries
+numpy>=1.23.0
+pandas>=1.5.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+scikit-learn>=1.2.0
+
+# NLP / Embeddings
+sentence-transformers>=2.2.2
+datasets>=2.12.0
+
+# FAISS for fast vector search
+faiss-cpu>=1.7.4.post2
+
+# Optional
+tqdm>=4.65.0
